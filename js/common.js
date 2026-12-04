@@ -28,14 +28,14 @@ primaryNav.addEventListener("click", (event) => {
 menuToggle.addEventListener("click", () => {
   const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
   menuToggle.setAttribute("aria-expanded", String(!isExpanded));
-  menuToggle.querySelector(".sr-only").textContent = isExpanded ? "메뉴 열기" : "메뉴 닫기";
+  menuToggle.querySelector(".blind").textContent = isExpanded ? "메뉴 열기" : "메뉴 닫기";
   primaryNav.classList.toggle("is-open", !isExpanded);
 });
 
 primaryNav.addEventListener("click", (event) => {
   if (event.target.closest("a")) {
     menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.querySelector(".sr-only").textContent = "메뉴 열기";
+    menuToggle.querySelector(".blind").textContent = "메뉴 열기";
     primaryNav.classList.remove("is-open");
   }
 });
