@@ -1,2 +1,6 @@
 node_modules/
 _site/
+
+# 개인 작업용 파일
+.cursor/
+gerz.bat

@@ -1,7 +1,7 @@
 $(document).ready(function() {
     $('.bxslider').bxSlider({
         mode: 'fade',
-        auto: false,
+        auto: true,
         pause: 5000,
         controls: false,
         pager: false,
