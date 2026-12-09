@@ -19,8 +19,12 @@
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.js"></script>
     <script defer src="{{ '/js/common.js' | url }}"></script>
     <script defer src="{{ '/js/index.js' | url }}"></script>
+    {% if kakaoMap %}
+    <script defer src="https://dapi.kakao.com/v2/maps/sdk.js?appkey={{ kakaoMap }}&autoload=false&libraries=services"></script>
+    <script defer src="{{ '/js/location.js' | url }}"></script>
+    {% endif %}
   </head>
-  <body>
+  <body{% if page.url == "/" %} class="is-home"{% endif %}>
     {% include "header.njk" %}
     <main>
       {{ content | safe }}

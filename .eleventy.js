@@ -1,5 +1,5 @@
 module.exports = function (eleventyConfig) {
-  ["css", "js", "img"].forEach((path) => {
+  ["css", "js", "img", "fonts"].forEach((path) => {
     eleventyConfig.addPassthroughCopy(path);
   });
 

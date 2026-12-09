@@ -1,5 +1,8 @@
 /* 헤더, 푸터 공통 css */
-.site-header{position: absolute; z-index: 5; top: 0; left: 0; display: flex; align-items: center; width: 100%; height: 88px; padding: 0 7.2%; color: #fff;}
+.site-header{position: fixed; z-index: 5; top: 0; left: 0; display: flex; align-items: center; width: 100%; height: 88px; padding: 0 7.2%; color: #fff; transition: transform 280ms ease, background-color 280ms ease;}
+.site-header.is-hidden{transform: translateY(-100%);}
+.site-header.is-solid, body:not(.is-home) .site-header{background: var(--dark);}
+body:not(.is-home) main{padding-top: 88px;}
 .brand{display: inline-flex; width: 150px; align-items: center;}
 .brand img{display: block; width: 100%; filter: brightness(0) invert(1);}
 .primary-nav{height: 100%; display: flex; align-items: center; gap: clamp(20px, 3vw, 45px); margin: 0 auto; padding-left: 3%; font-size: 17px; letter-spacing: 0.03em;}
@@ -10,8 +13,8 @@
 .submenu-toggle{display: grid; width: 18px; height: 36px; place-items: center; margin-left: 3px; padding: 0; border: 0; color: currentColor; background: transparent; cursor: pointer;}
 .submenu-toggle span{width: 5px; height: 5px; border-right: 1px solid currentColor; border-bottom: 1px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 180ms ease;}
 .submenu-toggle[aria-expanded="true"] span{transform: translateY(1px) rotate(225deg);}
-.submenu{position: absolute;z-index: 8;top: 90%;left: 50%;display: grid;width: max-content;min-width: 165px;gap: 5px;padding: 10px;border: 1px solid rgba(32, 34, 35, 0.08);border-radius: 12px;background: rgba(196, 166, 106, 0.88);box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);color: var(--dark);opacity: 0;pointer-events: none;transform: translate(-50%, 8px);transition: opacity 160ms ease, transform 160ms ease, visibility 160ms ease;visibility: hidden;}
-.submenu a{display: flex; min-height: 40px; align-items: center; justify-content: center; padding: 8px 14px; font-size: 15px; font-weight: 600; text-align: center; white-space: nowrap; transition: color 160ms ease, background 160ms ease, border-color 160ms ease;}
+.submenu{position: absolute;z-index: 8;top: 90%;left: 50%;display: grid;width: max-content;min-width: 165px;gap: 5px;padding: 10px;border: 1px solid rgba(32, 34, 35, 0.08);border-radius: 12px;background: rgba(196, 166, 106, 0.9);box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);color: var(--dark);opacity: 0;pointer-events: none;transform: translate(-50%, 8px);transition: opacity 160ms ease, transform 160ms ease, visibility 160ms ease;visibility: hidden;}
+.submenu a{display: flex; min-height: 40px; align-items: center; justify-content: center; padding: 8px 14px; font-size: 15px; font-weight: 600; text-align: center; white-space: nowrap; transition: color 160ms ease, background 160ms ease, border-color 160ms ease;letter-spacing: -0.05px;}
 .submenu a:hover, .submenu a:focus-visible{text-decoration: underline;}
 .nav-item:hover .submenu, .nav-item:focus-within .submenu, .nav-item.is-open .submenu{opacity: 1; pointer-events: auto; transform: translate(-50%, 0); visibility: visible;}
 .primary-nav a, .header-link{transition: opacity 180ms ease;}
@@ -25,7 +28,7 @@
 .footer{padding: 55px 0; color: rgba(255, 255, 255, 0.7); background: var(--dark);}
 .footer_inner{width: 1200px; margin: 0 auto; position: relative;}
 .footer_top{display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px;}
-.footer-brand{width: 130px;}
+.footer-brand{width: 160px;}
 .sns_area ul{display: flex; align-items: center; gap: 10px;}
 .sns_area .insta{display: block; width: 36px; height: 36px; border-radius: 50%; background: url("../img/insta_on.png") center / contain no-repeat;}
 .sns_area .insta img{display: block; width: 100%; height: 100%; transition: opacity 180ms ease;}
@@ -69,6 +72,7 @@ body:has(.primary-nav.is-open){overflow: hidden;}
 
 @media (max-width: 760px) {
 .site-header{height: 72px; padding-inline: 6%;}
+body:not(.is-home) main{padding-top: 72px;}
 .brand{width: 86px;}
 .primary-nav.is-open{position: absolute; top: 71px; right: 0; left: 0; display: flex; flex-direction: column; align-items: stretch; gap: 0; height: auto; margin: 0; padding: 10px 6% 16px; background: var(--dark);}
 .nav-item{display: flex; height: auto; flex-wrap: wrap; border-top: 1px solid rgba(255, 255, 255, 0.12);}

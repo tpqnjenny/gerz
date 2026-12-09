@@ -1,3 +1,5 @@
+main{background:var(--paper);}
+
 /* 메인 배너 */
 .main_banner{height: 100vh; overflow: hidden;}
 .main_banner .bx-wrapper{height: 100vh; margin: 0; border: none; box-shadow: none;}

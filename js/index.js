@@ -1,4 +1,5 @@
 $(document).ready(function() {
+    // main banner > bxslider
     $('.bxslider').bxSlider({
         mode: 'fade',
         auto: true,
