@@ -30,7 +30,7 @@ body:not(.is-home) main{padding-top: 88px;}
 .footer_top{display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px;}
 .footer-brand{width: 160px;}
 .sns_area ul{display: flex; align-items: center; gap: 10px;}
-.sns_area .insta{display: block; width: 36px; height: 36px; border-radius: 50%; background: url("../img/insta_on.png") center / contain no-repeat;}
+.sns_area .insta{display: block; width: 36px; height: 36px; border-radius: 50%; background: url("../img/index/insta_on.png") center / contain no-repeat;}
 .sns_area .insta img{display: block; width: 100%; height: 100%; transition: opacity 180ms ease;}
 .sns_area .insta:hover img, .sns_area .insta:focus-visible img{opacity: 0;}
 .footer_info{display: grid; gap: 4px; font-size: 16px; font-weight: 400; line-height: 1.7;}

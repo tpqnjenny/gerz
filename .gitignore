@@ -3,4 +3,5 @@ _site/
 
 # 개인 작업용 파일
 .cursor/
+.vscode/
 gerz.bat

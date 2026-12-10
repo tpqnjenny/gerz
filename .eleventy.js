@@ -1,6 +1,13 @@
+const path = require("path");
+const trimClientLogos = require("./scripts/client-logos");
+
 module.exports = function (eleventyConfig) {
-  ["css", "js", "img", "fonts"].forEach((path) => {
-    eleventyConfig.addPassthroughCopy(path);
+  ["css", "js", "img", "fonts"].forEach((dir) => {
+    eleventyConfig.addPassthroughCopy(dir);
+  });
+
+  eleventyConfig.on("eleventy.after", () => {
+    return trimClientLogos(path.join(__dirname, "_site", "img", "clients"));
   });
 
   return {
